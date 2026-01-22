@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../basics"
+		},
+		{
+			"path": "../tags"
+		},
+		{
+			"path": "../tables"
+		},
+		{
+			"path": "../banking"
+		},
+		{
+			"path": "../html"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "banking"
+	}
+}
